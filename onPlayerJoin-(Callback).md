@@ -1,4 +1,4 @@
-`onPlayerJoin` is a callback that may be used only in `World Code`, it is used to execute the code contained within in it when it is executed.
+`onPlayerJoin` is a callback that may be used only in [World Code](https://github.com/Sheriff-Unit-3/Bloxd.io-API-code/wiki/World-Code), it is used to execute the code contained within in it when it is executed.
 ```js
 onPlayerJoin = (playerId, fromGameReset) => {}
 ```
