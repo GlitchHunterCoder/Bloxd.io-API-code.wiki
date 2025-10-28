@@ -1,2 +1,3 @@
 Welcome to the Bloxd.io-API-code wiki!
-We are currently working on this, you can find documentation currently under the Code tab.
+
+This is currently not finished, but we do have some pages setup right now, take a look and learn!
